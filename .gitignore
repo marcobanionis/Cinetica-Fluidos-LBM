@@ -1,0 +1,10 @@
+programa_lbm
+*.o
+*.out
+*.aux
+*.log
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+inspecao_codigo.*
