@@ -1,10 +1,10 @@
 programa_lbm
 *.o
-*.out
 *.aux
 *.log
+*.out
 *.toc
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-inspecao_codigo.*
+LBM_1.pdf
+dados/*.csv
+dados/*.vtk
+!dados/*.png

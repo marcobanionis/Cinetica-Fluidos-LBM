@@ -10,9 +10,11 @@ public:
     static void generatePDF(
         const std::string& baseFilename,
         const std::vector<LBM::ResultadoSimulacao>& resultadosCavity,
-        const LBM::ResultadoSimulacao& resDuto,
-        const LBM::ResultadoSimulacao& resIBM
+        const LBM::AnaliseMalha& analiseMalha,
+        const std::vector<LBM::ResultadoDuto2D>& resultadosDuto,
+        const LBM::AnaliseMalhaDuto& analiseDuto,
+        const std::vector<LBM::ResultadoIBM2D>& resultadosIBM
     );
 };
 
-#endif // RELATORIO_H
+#endif
