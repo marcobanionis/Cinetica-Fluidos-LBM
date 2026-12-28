@@ -479,11 +479,9 @@ Conforme previsto pela análise assintótica de He et al.\ (1997) e Krüger et a
 \vfill
     \noindent\rule{\textwidth}{0.4pt}
     \footnotesize
-    \noindent\textbf{Declaração de Uso de Ferramentas de Inteligência Artificial (Portaria CAPES nº 494/2026):} Em observância aos princípios de transparência, integridade acadêmica e preservação da autonomia intelectual estabelecidos pela Portaria CAPES nº 494, de 10 de dezembro de 2026, declara-se que sistemas de inteligência artificial generativa foram empregados como recurso de apoio técnico na implementação e depuração do código computacional em C++, na estruturação sintática do relatório em \LaTeX/\texttt{pgfplots} e na revisão estilística da redação. Toda a formulação física, definição dos experimentos numéricos, execução das simulações, pós-processamento no \textit{ParaView} e análise crítica dos resultados são de autoria, validação e responsabilidade exclusiva do discente.
-    \normalsize
-
-\\vspace{0.6cm}
-\noindent\textbf{Disponibilidade do Código-Fonte:} A implementação completa em C++ do solucionador D2Q9-BGK (incluindo os módulos de contorno \textit{Half-Way Bounce-Back}, forçamento discreto de Guo, acoplamento \textit{Immersed Boundary Method -- Multi-Direct Forcing} e geração automatizada dos gráficos em \LaTeX/\texttt{pgfplots}) está disponível para verificação e reprodutibilidade no repositório GitHub: \texttt{marcobanionis/Cinetica-Fluidos-LBM} (\url{https://github.com/marcobanionis/Cinetica-Fluidos-LBM.git}).
+    \noindent\textbf{Declaração de Uso de Ferramentas de Inteligência Artificial (Portaria CAPES nº 494/2026):} Em observância aos princípios de transparência, integridade acadêmica e preservação da autonomia intelectual estabelecidos pela Portaria CAPES nº 494, de 10 de dezembro de 2026, declara-se que sistemas de inteligência artificial generativa foram empregados como recurso de apoio técnico na implementação e depuração do código computacional em C++, na estruturação sintática do relatório em \LaTeX/\texttt{pgfplots} e na revisão estilística da redação. Toda a formulação física, definição dos experimentos numéricos, execução das simulações, pós-processamento no \textit{ParaView} e análise crítica dos resultados são de autoria, validação e responsabilidade exclusiva do discente. \\
+    \noindent\textbf{Disponibilidade do Código-Fonte:} A implementação completa em C++ do solucionador D2Q9-BGK (Capítulos 1, 2 e 3) está disponível para verificação e reprodutibilidade no repositório GitHub: marcobanionis/Cinetica-Fluidos-LBM (\url{https://github.com/marcobanionis/Cinetica-Fluidos-LBM.git}).
+\normalsize
 
 \renewcommand{\bibname}{Referências Bibliográficas}
 \begin{thebibliography}{99}
